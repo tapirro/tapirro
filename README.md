@@ -2,12 +2,30 @@
 
 Open-source tools and datasets for Latin American medicinal plant research.
 
-**Projects:**
+[![Website](https://img.shields.io/badge/Website-botanicaandina.com-green)](https://botanicaandina.com)
+[![Plants](https://img.shields.io/badge/Plants-250-blue)](https://github.com/tapirro/andean-plants-database)
+[![Interactions](https://img.shields.io/badge/Drug%20Interactions-592-orange)](https://github.com/tapirro/herb-drug-interaction-checker)
+[![License](https://img.shields.io/badge/License-MIT-yellow)](https://github.com/tapirro/herb-drug-interaction-checker/blob/main/LICENSE)
 
-- [Herb-Drug Interaction Checker](https://github.com/tapirro/herb-drug-interaction-checker) -- check interactions between 250 medicinal plants and prescription drugs ([live tool](https://botanicaandina.com/herramientas/interacciones/))
-- [Andean Plants Database](https://github.com/tapirro/andean-plants-database) -- open dataset of 250 medicinal plants from the Andes and Amazon
-- [Herbal Medicine API](https://github.com/tapirro/herbal-medicine-api) -- zero-dependency Python API for herb-drug interaction queries
+---
 
-**Website:** [botanicaandina.com](https://botanicaandina.com)
+#### Projects
 
-592 documented herb-drug interactions. All data sourced from EMA, ESCOP, WHO, and PubMed.
+| Project | Description | Links |
+|---------|-------------|-------|
+| **[Herb-Drug Interaction Checker](https://github.com/tapirro/herb-drug-interaction-checker)** | Check interactions between 250 medicinal plants and 53 drug classes. Client-side, no tracking. | [Live Tool](https://botanicaandina.com/herramientas/interacciones/) |
+| **[Andean Plants Database](https://github.com/tapirro/andean-plants-database)** | Open dataset: scientific names, common names (ES/EN), traditional uses, drug interactions. | [Browse Encyclopedia](https://botanicaandina.com/noticias/) |
+| **[Herbal Medicine API](https://github.com/tapirro/herbal-medicine-api)** | Zero-dependency Python API for herb-drug interaction queries. Single file, no framework. | [Documentation](https://github.com/tapirro/herbal-medicine-api#quick-start) |
+
+#### Data Coverage
+
+- **250** medicinal plants (Andean, Amazonian, and pan-Latin American species)
+- **53** drug classes with individual medications
+- **592** documented herb-drug interactions
+- Sources: EMA/ESCOP monographs, WHO guidelines, PubMed systematic reviews, TRAMIL database
+
+#### Why This Exists
+
+Most herb-drug interaction databases miss the plants used daily across Latin America: cat's claw (*Uncaria tomentosa*), maca (*Lepidium meyenii*), sangre de drago (*Croton lechleri*), sacha inchi (*Plukenetia volubilis*). We built open tools to fill that gap.
+
+**Website:** [botanicaandina.com](https://botanicaandina.com) — Andean medicinal plants encyclopedia with evidence-based monographs.
