@@ -16,6 +16,7 @@ Open-source tools and datasets for Latin American medicinal plant research.
 | **[Herb-Drug Interaction Checker](https://github.com/tapirro/herb-drug-interaction-checker)** | Check interactions between 250 medicinal plants and 53 drug classes. Client-side, no tracking. | [Live Tool](https://botanicaandina.com/herramientas/interacciones/) |
 | **[Andean Plants Database](https://github.com/tapirro/andean-plants-database)** | Open dataset: scientific names, common names (ES/EN), traditional uses, drug interactions. | [Browse Encyclopedia](https://botanicaandina.com/noticias/) |
 | **[Herbal Medicine API](https://github.com/tapirro/herbal-medicine-api)** | Zero-dependency Python API for herb-drug interaction queries. Single file, no framework. | [Documentation](https://github.com/tapirro/herbal-medicine-api#quick-start) |
+| **[Hilart Shorts](https://github.com/tapirro/hilart-shorts)** | AI-generated educational health videos about natural supplements for Colombia and Peru. | [Watch Videos](https://tapirro.github.io/hilart-shorts/) |
 
 #### Data Coverage
 
